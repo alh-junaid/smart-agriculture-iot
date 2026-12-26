@@ -1,0 +1,16 @@
+# Secrets — NEVER commit real Wi-Fi passwords or Blynk tokens
+firmware/smart_agri_esp32/secrets.h
+**/secrets.h
+
+# Build artifacts
+build/
+.pio/
+*.bin
+*.elf
+*.map
+
+# OS & editor files
+.DS_Store
+.vscode/
+*.swp
+*~
